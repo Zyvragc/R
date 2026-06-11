@@ -1,0 +1,16 @@
+GUIDE CLIENT - RESTAURANT PREMIUM
+
+À personnaliser:
+1. Logo: remplacez xx1amazonico-logo.png.
+2. Nom, téléphone, WhatsApp, adresse: modifiez config.js.
+3. Photos: remplacez les liens d'images dans les HTML ou utilisez vos propres fichiers.
+4. Menu: modifiez les pages a-pizzas.html, a-pates.html, etc.
+5. Mise en ligne: hébergement + domaine + QR code vers qr-menu.html.
+
+Pages incluses:
+index.html, amenu.html, reservation.html, offres.html, galerie.html, avis.html,
+evenements.html, contact.html, a-propos.html, espaces.html, traiteur.html,
+qr-menu.html, admin.html + pages menu.
+
+Fonctions:
+Panier, commande WhatsApp, réservation WhatsApp, QR menu, SEO local, avis, galerie, événements.
